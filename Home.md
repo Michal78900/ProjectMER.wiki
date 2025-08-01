@@ -2,6 +2,7 @@
 *Documentation is a subject to change as the plugin evolves.*
 
 ## Quick guides
-- [Installing the plugin]()
-- [Creating your first map]()
-- [Auto loading maps]()
+- [Installing the plugin](./Installation)
+- [Handling the permissions](./Permissions)
+- [Configs structure](./Configs)
+- [Plugin terminology](./Terminology)
